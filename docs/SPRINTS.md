@@ -42,8 +42,8 @@ At the end of each stage, compare your work with the complete files. Start the n
 
 ### Day 1: Project setup
 
-- [ ] **1.1** Create the `backend/`, `frontend/`, `eval/` and `docs/` folders, `.gitignore` and `.env.example`. Keep `.env` out of Git.
-- [ ] **1.2** Create the FastAPI app with a `/health` route and a settings module that reads environment variables.
+- [x] **1.1** Create the `backend/`, `frontend/`, `eval/` and `docs/` folders, `.gitignore` and `.env.example`. Keep `.env` out of Git.
+- [x] **1.2** Create the FastAPI app with a `/health` route and a settings module that reads environment variables.
 - [ ] **1.3** Write the backend Dockerfile and a Compose file with the API, PostgreSQL and Qdrant, with a volume for each data store and one for uploads.
 - [ ] **1.4** Check that `docker compose up` starts all three and Swagger opens at `/docs`.
 
